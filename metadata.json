@@ -1,0 +1,5 @@
+{
+  "name": "Windows Surveillance Analysis",
+  "description": "A technical report and dashboard visualizing systemic anomalies in Windows surveillance tools, CVE correlations, and forensic analysis.",
+  "requestFramePermissions": []
+}
